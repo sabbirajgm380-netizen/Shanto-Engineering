@@ -33,6 +33,8 @@ serve the folder with any static host. Sample titles are fictional.
 | `FIELD-GUIDE.md` | What every field means |
 | `sample-catalog.json` | Fictional example data |
 | `index.html` / `styles.css` / `app.js` | Simple catalog UI, full code |
+| `API.md` | Content API structure (metadata only) |
+| `DATABASE.md` | Database table structure |
 
 ## Rules
 
