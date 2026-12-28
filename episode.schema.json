@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Episode",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "seriesId",
+    "seasonNumber",
+    "episodeNumber",
+    "title"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seriesId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seasonNumber": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "episodeNumber": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "overview": {
+      "type": "string"
+    },
+    "airDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "runtimeMinutes": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "still": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "alt"
+          ],
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "alt": {
+              "type": "string",
+              "minLength": 1
+            },
+            "aspectRatio": {
+              "type": "string",
+              "enum": [
+                "2:3",
+                "16:9"
+              ]
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "rating": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score",
+        "votes"
+      ],
+      "properties": {
+        "score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 10
+        },
+        "votes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

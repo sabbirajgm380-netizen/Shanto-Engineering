@@ -1,0 +1,169 @@
+{
+  "sections": [
+    {
+      "id": "trending-now",
+      "title": "Trending Now",
+      "layout": "row",
+      "priority": 1,
+      "items": [
+        {
+          "id": "movie-001",
+          "contentType": "movie",
+          "title": "The Last Lighthouse",
+          "subtitle": "2026 - Drama",
+          "poster": {
+            "url": "https://example.com/posters/the-last-lighthouse.jpg",
+            "alt": "The Last Lighthouse poster",
+            "aspectRatio": "2:3"
+          },
+          "year": 2026,
+          "ratingScore": 8.4,
+          "genres": [
+            "Drama"
+          ],
+          "quality": "FHD",
+          "layout": "poster"
+        },
+        {
+          "id": "series-001",
+          "contentType": "series",
+          "title": "Monsoon City",
+          "subtitle": "2 Seasons",
+          "poster": {
+            "url": "https://example.com/posters/monsoon-city.jpg",
+            "alt": "Monsoon City poster",
+            "aspectRatio": "2:3"
+          },
+          "year": 2025,
+          "ratingScore": 8.9,
+          "genres": [
+            "Thriller",
+            "Crime"
+          ],
+          "quality": "4K",
+          "layout": "poster"
+        }
+      ]
+    }
+  ],
+  "movies": [
+    {
+      "id": "movie-001",
+      "slug": "the-last-lighthouse",
+      "type": "movie",
+      "title": "The Last Lighthouse",
+      "originalTitle": null,
+      "overview": "A keeper and his daughter guard the last lighthouse on a storm coast.",
+      "releaseDate": "2026-03-14",
+      "year": 2026,
+      "runtimeMinutes": 118,
+      "genres": [
+        "Drama"
+      ],
+      "languages": [
+        "English"
+      ],
+      "country": "United Kingdom",
+      "rating": {
+        "score": 8.4,
+        "votes": 12540
+      },
+      "poster": {
+        "url": "https://example.com/posters/the-last-lighthouse.jpg",
+        "alt": "The Last Lighthouse poster",
+        "aspectRatio": "2:3"
+      },
+      "backdrop": {
+        "url": "https://example.com/backdrops/the-last-lighthouse.jpg",
+        "alt": "The Last Lighthouse backdrop",
+        "aspectRatio": "16:9"
+      },
+      "quality": "FHD",
+      "ageRating": "PG-13",
+      "cast": [
+        {
+          "name": "Example Actor",
+          "character": "The Keeper",
+          "profileImage": null
+        }
+      ],
+      "directors": [
+        "Example Director"
+      ],
+      "tags": [
+        "trending"
+      ],
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    }
+  ],
+  "series": [
+    {
+      "id": "series-001",
+      "slug": "monsoon-city",
+      "type": "series",
+      "title": "Monsoon City",
+      "originalTitle": null,
+      "overview": "A detective returns home as the monsoon floods the old city.",
+      "firstAirDate": "2025-06-01",
+      "lastAirDate": null,
+      "year": 2025,
+      "status": "returning",
+      "episodeRuntimeMinutes": 46,
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "languages": [
+        "Bengali",
+        "English"
+      ],
+      "country": "Bangladesh",
+      "rating": {
+        "score": 8.9,
+        "votes": 8420
+      },
+      "poster": {
+        "url": "https://example.com/posters/monsoon-city.jpg",
+        "alt": "Monsoon City poster",
+        "aspectRatio": "2:3"
+      },
+      "backdrop": null,
+      "quality": "4K",
+      "ageRating": "TV-MA",
+      "cast": [],
+      "creators": [
+        "Example Creator"
+      ],
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1",
+          "poster": null,
+          "episodes": [
+            {
+              "id": "series-001-s01e01",
+              "seriesId": "series-001",
+              "seasonNumber": 1,
+              "episodeNumber": 1,
+              "title": "First Rain",
+              "overview": "The river rises and an old case reopens.",
+              "airDate": "2025-06-01",
+              "runtimeMinutes": 48,
+              "still": null,
+              "rating": {
+                "score": 8.7,
+                "votes": 910
+              }
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "trending"
+      ],
+      "createdAt": "2026-12-29T00:00:00Z",
+      "updatedAt": "2026-12-29T00:00:00Z"
+    }
+  ]
+}

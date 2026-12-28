@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CatalogSection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "layout",
+    "items"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "layout": {
+      "enum": [
+        "hero",
+        "row",
+        "grid"
+      ]
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "content-card.schema.json"
+      }
+    },
+    "priority": {
+      "type": "integer",
+      "minimum": 0
+    }
+  }
+}

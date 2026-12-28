@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ContentCard",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "contentType",
+    "title",
+    "poster"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "contentType": {
+      "enum": [
+        "movie",
+        "series"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "poster": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "alt"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aspectRatio": {
+          "type": "string",
+          "enum": [
+            "2:3",
+            "16:9"
+          ]
+        }
+      }
+    },
+    "backdrop": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "url",
+            "alt"
+          ],
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "alt": {
+              "type": "string",
+              "minLength": 1
+            },
+            "aspectRatio": {
+              "type": "string",
+              "enum": [
+                "2:3",
+                "16:9"
+              ]
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1888,
+      "maximum": 2100
+    },
+    "ratingScore": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 10
+    },
+    "genres": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 3
+    },
+    "quality": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "SD",
+        "HD",
+        "FHD",
+        "4K",
+        null
+      ]
+    },
+    "badge": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "layout": {
+      "enum": [
+        "poster",
+        "landscape",
+        "hero"
+      ],
+      "default": "poster"
+    }
+  }
+}
