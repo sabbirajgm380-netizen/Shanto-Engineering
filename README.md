@@ -9,9 +9,16 @@ This repository contains only the **content layer**:
 - Poster, backdrop and card design specification
 - Field guide and fictional sample data
 
-It intentionally contains **no UI/UX code, no streaming or download
-endpoints, no API keys and no secrets**. Any app or website can read
-content that follows these schemas and render it in its own design.
+It contains **no streaming or download endpoints, no API keys and no
+secrets**. Any app or website can read content that follows these
+schemas and render it in its own design.
+
+## Simple UI
+
+`index.html`, `styles.css` and `app.js` are a complete simple catalog
+UI: hero, trending row, movie and series grids, search, genre filter
+and a detail view with episodes. Open `index.html` in a browser, or
+serve the folder with any static host. Sample titles are fictional.
 
 ## Files
 
@@ -25,6 +32,7 @@ content that follows these schemas and render it in its own design.
 | `CONTENT-DESIGN.md` | Poster, backdrop and card design rules |
 | `FIELD-GUIDE.md` | What every field means |
 | `sample-catalog.json` | Fictional example data |
+| `index.html` / `styles.css` / `app.js` | Simple catalog UI, full code |
 
 ## Rules
 

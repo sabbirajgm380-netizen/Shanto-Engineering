@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shanto Engineering - Movie & Series Catalog</title>
+<meta name="description" content="Simple movie and series catalog UI by Shanto Engineering.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">S</span> Shanto<span>Engineering</span></a>
+  <nav class="nav">
+    <a href="#home" class="active">Home</a>
+    <a href="#movies">Movies</a>
+    <a href="#series">Series</a>
+  </nav>
+  <label class="search">
+    <span aria-hidden="true">&#128269;</span>
+    <input id="searchInput" type="search" placeholder="Search title..." aria-label="Search title">
+  </label>
+</header>
+
+<main id="home">
+  <section class="hero" id="hero"></section>
+
+  <section class="filters" aria-label="Genre filter">
+    <div id="genreChips" class="chips"></div>
+  </section>
+
+  <section class="section" id="trendingSection">
+    <div class="section-head"><h2>Trending Now</h2></div>
+    <div class="row" id="trendingRow"></div>
+  </section>
+
+  <section class="section" id="movies">
+    <div class="section-head"><h2>Movies</h2></div>
+    <div class="grid" id="movieGrid"></div>
+  </section>
+
+  <section class="section" id="series">
+    <div class="section-head"><h2>Series</h2></div>
+    <div class="grid" id="seriesGrid"></div>
+  </section>
+
+  <p class="empty" id="emptyState" hidden>No title found. Try another search.</p>
+</main>
+
+<footer class="footer">
+  <p><strong>Shanto Engineering</strong> - content design, schema and simple catalog UI.</p>
+</footer>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <article class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <div id="modalContent"></div>
+  </article>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
