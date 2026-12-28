@@ -63,7 +63,7 @@ let activeGenre = "All";
 let query = "";
 
 const gradient = (item) =>
-  `linear-gradient(160deg, hsl(${item.hue} 72% 42%), hsl(${(item.hue + 55) % 360} 78% 18%))`;
+  `linear-gradient(160deg, hsl(${item.hue} 85% 52%), hsl(${(item.hue + 55) % 360} 85% 30%))`;
 
 const metaLine = (item) =>
   `${item.year} &middot; <span class="star">&#9733; ${item.rating.toFixed(1)}</span> &middot; ${item.genres[0]}`;

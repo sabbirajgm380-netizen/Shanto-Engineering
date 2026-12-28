@@ -1,7 +1,8 @@
 /* Shanto Engineering - simple catalog UI */
 :root{
-  --bg:#0b0b10; --surface:#16161f; --surface-2:#1f1f2b;
-  --text:#ffffff; --muted:#b8b8c4; --accent:#e50914; --star:#f5c518;
+  color-scheme:dark;
+  --bg:#101018; --surface:#1c1c28; --surface-2:#262636;
+  --text:#ffffff; --muted:#d4d4e0; --accent:#f6121d; --star:#ffc61a;
   --radius:14px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -26,17 +27,17 @@ button{font:inherit;cursor:pointer}
 .search input::placeholder{color:var(--muted)}
 
 /* Hero */
-.hero{position:relative;min-height:420px;display:flex;align-items:flex-end;
+.hero{position:relative;min-height:340px;display:flex;align-items:flex-end;
   padding:40px 20px;background-size:cover;background-position:center}
 .hero::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(to top,var(--bg) 4%,rgba(11,11,16,.35) 55%,rgba(11,11,16,.15))}
+  background:linear-gradient(to top,var(--bg) 2%,rgba(16,16,24,.18) 55%,rgba(16,16,24,0))}
 .hero-inner{position:relative;z-index:1;max-width:640px}
 .hero-badge{display:inline-block;background:var(--accent);color:#fff;font-size:12px;
   font-weight:700;letter-spacing:.08em;padding:4px 10px;border-radius:6px;text-transform:uppercase}
 .hero h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:14px 0 10px}
 .hero-meta{color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;font-size:15px}
 .hero-meta .star{color:var(--star);font-weight:700}
-.hero-overview{color:#e6e6ee;margin:12px 0 20px;display:-webkit-box;
+.hero-overview{color:#ffffff;margin:12px 0 20px;display:-webkit-box;
   -webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .btn{border:0;border-radius:10px;padding:12px 26px;font-weight:700;font-size:16px}
 .btn-primary{background:var(--accent);color:#fff}
@@ -55,8 +56,8 @@ button{font:inherit;cursor:pointer}
 .section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px}
 .section-head h2{font-size:22px}
 .row{display:flex;gap:14px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}
-.row .card{flex:0 0 150px;scroll-snap-align:start}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px 14px;padding-bottom:16px}
+.row .card{flex:0 0 126px;scroll-snap-align:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:16px 14px;padding-bottom:16px}
 
 /* Card */
 .card{background:none;border:0;color:inherit;text-align:left;padding:0}
@@ -86,7 +87,7 @@ button{font:inherit;cursor:pointer}
 .modal-hero h2{position:relative;z-index:1;font-size:34px;line-height:1.1}
 .modal-body{padding:6px 24px 30px}
 .modal-body .hero-meta{margin-bottom:12px}
-.modal-body p{color:#e6e6ee}
+.modal-body p{color:#ffffff}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:20px 0}
 .fact{background:var(--surface-2);border-radius:12px;padding:12px}
 .fact small{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
@@ -107,6 +108,10 @@ button{font:inherit;cursor:pointer}
 }
 @media(max-width:560px){
   .nav{display:none}
-  .search input{width:110px}
-  .hero{min-height:360px}
+  .topbar{gap:12px;padding:10px 14px;flex-wrap:nowrap}
+  .brand{font-size:16px;white-space:nowrap}
+  .search{flex:1;min-width:0}
+  .search input{width:100%;min-width:0}
+  .hero{min-height:320px;padding:28px 16px}
+  .section,.filters{padding-left:16px;padding-right:16px}
 }
